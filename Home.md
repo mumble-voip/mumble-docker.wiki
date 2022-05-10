@@ -1,4 +1,4 @@
 Welcome to the mumble-docker wiki!
 
 Docker-compose examples:
-- [Mumble-server + Mumo](https://github.com/mumble-voip/mumble-docker/wiki/docker_exampe_mumble_mumo)
+- [Mumble-server + Mumo + Postgres](https://github.com/mumble-voip/mumble-docker/wiki/docker_example_mumble_mumo_postgres)
