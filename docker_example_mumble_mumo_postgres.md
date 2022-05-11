@@ -23,8 +23,6 @@ services:
         ports:
             - 64738:64738
             - 64738:64738/udp
-        expose:
-            - 6502
         depends_on:
             - postgres
 
