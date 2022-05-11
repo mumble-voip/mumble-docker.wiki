@@ -52,6 +52,6 @@ services:
             - ../data/postgres/data:/var/lib/postgresql/data
 ```
 
-Because Mumble-Moderator (MUMO) need Ice access, I run it into the same network as mumble-server. This way, Mumo is local for mumble-server, so 127.0.0.1 can be use to reach Ice port.
+Because Mumble-Moderator (MUMO) need Ice access, I run it with a shared network as mumble-server. This way, Mumo is local for mumble-server, so 127.0.0.1 can be use to reach Ice port.
 
 All ${XXXXX} variables are inside the `.env` file, this avoid people how have access to my docker-compose to get the sensitives information ([See official docs](https://docs.docker.com/compose/environment-variables/))
