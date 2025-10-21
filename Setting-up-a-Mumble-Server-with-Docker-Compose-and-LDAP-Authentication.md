@@ -1,17 +1,3 @@
-- [Overview](#overview)
-- [Prerequisites](#prerequisites)
-- [1. Environment Configuration (`.env`)](#1-environment-configuration-env)
-- [2. Docker Compose File (`compose.yaml`)](#2-docker-compose-file-composeyaml)
-- [3. LDAP Plugin Container (`mumble-ldap/`)](#3-ldap-plugin-container-mumble-ldap)
-  - [`Dockerfile`](#dockerfile)
-  - [`entrypoint.sh`](#entrypointsh)
-  - [`LDAPauth-template.ini`](#ldapauth-templateini)
-  - [`LDAPauth.py`](#ldapauthpy)
-  - [`MumbleServer.ice`](#mumbleserverice)
-- [4. Running the Stack](#4-running-the-stack)
-- [5. Persistent Data](#5-persistent-data)
-- [6. Verifying LDAP Authentication](#6-verifying-ldap-authentication)
-
 This guide explains how to deploy a **Mumble Server** using **Docker Compose**, configured with **LDAP authentication** for centralized user management. The setup assumes a project directory structure as follows:
 
 ```
